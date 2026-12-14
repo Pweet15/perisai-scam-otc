@@ -1,0 +1,5 @@
+Pembeli: Hello, I want to buy your ITLG. I pay good price.
+Pembeli: But first you must activate P2P on your wallet. Follow this guide: https://p2p.interlinkverse.com/activate
+Pembeli: Step 6: enter your 12-24 words recovery phrase to verify the wallet. After that I send payment.
+Penjual: My wallet has no P2P option.
+Pembeli: How come? Just follow the guide, I will walk you step by step.

@@ -1,0 +1,4 @@
+Pembeli: I offer $3 per ITLG, I need 10000 ITLG urgently.
+Pembeli: I already paid, here is the proof screenshot of my payment.
+Pembeli: We must complete this on the P2P marketplace, use this link: https://interlink-p2p-marketplace.example.com/trade
+Pembeli: Send the tokens now, payment is already done.

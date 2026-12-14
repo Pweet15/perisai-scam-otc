@@ -1,0 +1,4 @@
+Pembeli: We buy at $0.009 per ITLG, all 17585.
+Penjual: OK, payment first or escrow of my choice.
+Pembeli: No escrow, and I will not pay first. Our guild guidelines do not allow it.
+Pembeli: Send first a test transfer of 1000 ITLG for verification. Yesterday we lost $30, so you must send first to prove trust.
